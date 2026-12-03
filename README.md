@@ -227,7 +227,7 @@ Besides everything above:
 
 ## saving
 
-Everything saves with norns PSETs (**PARAMS > PSET**), including each string's world and the drift settings. The chosen worlds aren't saved: choose them again after loading. PSETs saved before v0.4 load their one world onto all three strings.
+Everything saves with norns PSETs (**PARAMS > PSET**), including each string's world and the drift settings. The chosen worlds aren't saved: choose them again after loading.
 
 ## MIDI
 
