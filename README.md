@@ -50,7 +50,7 @@ From maiden, type:
 
 Or copy the whole `noiz_manifold` folder into `dust/code/` on the norns. From a Mac: in Finder pick **Go > Connect to Server**, enter `smb://norns.local`, user `we`, password `sleep`, and drag the folder into `dust/code`.
 
-noiz manifold has its own SuperCollider engine, so after installing (and after every update) run **SYSTEM > RESTART** once before you load it. If you forget, the screen says *engine out of date*.
+noiz manifold has its own SuperCollider engine, so after installing (and after every update) run **SYSTEM > RESTART** once before you load it. Until you do, norns can't find the engine: on a first install the script fails to load (norns may say *load audio failed* and freeze; if it does, switch the norns off and on again, which counts as the restart), and after an update the screen says *engine out of date*.
 
 Load it from **SELECT**. It opens with the NoiZ Temple logo, which derezzes into the strings after a couple of seconds. Any key, encoder, grid press or arc turn derezzes it straight away. The strings are already listening underneath.
 
